@@ -2,11 +2,14 @@
 
 ## Purpose
 
-This repository is used by the SIMET team to help track the base firmware used in SIMETBOX images.  Normal users are encouraged to work directly off the upstream openwrt repository, instead.
+This repository is used by the SIMET team to help track the base firmware used in SIMETBOX images.  Normal users are encouraged to work directly off the upstream openwrt/* repository, instead.
 
 ## Relevant remarks
 
-Currently, SIMETBOX is based in the OpenWRT Chaos Calmer branch, which is set as the default branch of this repository.  The default branch will reflect the branch used by the newest SIMET-provided firmware images, and may change in the future.
+Currently, SIMETBOX is based in the OpenWRT "Chaos Calmer" release (chaos_calmer branch), which is set as the default branch of this repository.  The default branch will reflect the branch used by the newest SIMET-provided firmware images, and will change in the future.
+
+The chaos_calmer branch comes from a different remote than openwrt/openwrt, i.e. from openwrt/chaos_calmer (cloned also at simetnicbr/openwrt-chaos_calmer).
+
 
 Active branches for SIMETBOX:
 * chaos_calmer  (production)
