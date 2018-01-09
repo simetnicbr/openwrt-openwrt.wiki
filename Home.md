@@ -10,6 +10,9 @@ Currently, SIMETBOX is based in the OpenWRT "Chaos Calmer" release (chaos_calmer
 
 The chaos_calmer branch comes from a different remote than openwrt/openwrt, i.e. from openwrt/chaos_calmer (cloned also at simetnicbr/openwrt-chaos_calmer).
 
+The master branch may be rewond/rebased/modified when appropriate (e.g. because of still-in-development hardware support that has not been accepted upstream yet).
+
 
 Active branches for SIMETBOX:
 * chaos_calmer  (production)
+* master        (alpha)
