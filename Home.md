@@ -6,9 +6,16 @@ This repository is used by the SIMET team to help track the base firmware used i
 
 This repository may include hardware enablement support for equipments sold in Brazil that are not yet present upstream, or unacceptable for upstream.
 
+## Activity tracking
+
+Relevant public activity is tracked here:
+[SIMETBox project @ github/simetnicbr](https://github.com/orgs/simetnicbr/projects/1)
+
 ## Relevant remarks
 
-Currently, SIMETBOX is based in the OpenWRT "Chaos Calmer" release (chaos_calmer branch), which is set as the default branch of this repository.  The default branch will reflect the branch used by the newest SIMET-provided firmware images, and will change in the future.
+Currently, SIMETBOX images are based in the OpenWRT "Chaos Calmer" release (chaos_calmer branch).  However, this is now considered a legacy version of the SIMETBOX stack.
+
+All production work is being done on both the lede-17.01 and master branches.  This may change in the future.  Currently, we consider the lede-17.01 the more stable branch of the stack, so it is set as the default.
 
 The chaos_calmer branch comes from a different remote than openwrt/openwrt, i.e. from openwrt/chaos_calmer (cloned also at simetnicbr/openwrt-chaos_calmer).
 
@@ -16,5 +23,6 @@ The chaos_calmer branch comes from a different remote than openwrt/openwrt, i.e.
 
 
 Active branches for SIMETBOX:
-* chaos_calmer  (production)
-* master        (alpha, hardware enablement)
+* chaos_calmer  (production, legacy)
+* lede-17.01    (production)
+* master        (production, hardware enablement)
