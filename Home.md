@@ -13,9 +13,9 @@ Relevant public activity is tracked here:
 
 ## Relevant remarks
 
-Currently, SIMETBOX images are based in the OpenWRT "Chaos Calmer" release (chaos_calmer branch).  However, this is now considered a legacy version of the SIMETBOX stack.
+Currently, SIMETBOX binary images available at the SIMET website are based in the OpenWRT "Chaos Calmer" release (chaos_calmer branch).  However, this is now considered a legacy version of the SIMETBOX stack.
 
-All production work is being done on both the lede-17.01 and master branches.  This may change in the future.  Currently, we consider the lede-17.01 the more stable branch of the stack, so it is set as the default.
+All production work is being done on the lede-17.01, openwrt-18.06 and master branches.  This may change in the future.  Currently, we consider the lede-17.01 the more stable branch of the stack, so it is set as the default.
 
 The chaos_calmer branch comes from a different remote than openwrt/openwrt, i.e. from openwrt/chaos_calmer (cloned also at simetnicbr/openwrt-chaos_calmer).
 
@@ -25,4 +25,5 @@ The chaos_calmer branch comes from a different remote than openwrt/openwrt, i.e.
 Active branches for SIMETBOX:
 * chaos_calmer  (production, legacy)
 * lede-17.01    (production)
+* openwrt-18.06 (pre-production, hardware enablement)
 * master        (production, hardware enablement)
