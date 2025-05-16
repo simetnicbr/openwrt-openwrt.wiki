@@ -15,7 +15,7 @@ Relevant public activity is tracked here:
 
 ## Relevant remarks
 
-SIMETBOX binary images available at the SIMET website are based on the latest OpenWRT release that is considered stable for that platform.  This may include stuff as old as OpenWRT "Chaos Calmer", in which case that platform is considered a legacy hardware platform and might not receive all feature updates.
+SIMETBOX binary images available at the SIMET website are only for personal use, and cannot be used on ISP CPEs, due to password policy.  They may be based on older OpenWRT release branches that were considered stable for that platform.  This may include stuff as old as OpenWRT "Chaos Calmer", in which case that platform is considered a legacy hardware platform and might not receive all SIMET feature updates.
 
 The chaos_calmer branch comes from a different remote than openwrt/openwrt, i.e. from openwrt/chaos_calmer (cloned also at simetnicbr/openwrt-chaos_calmer).
 
