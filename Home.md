@@ -23,11 +23,12 @@ The chaos_calmer branch comes from a different remote than openwrt/openwrt, i.e.
 
 
 Active branches for SIMETBOX:
-* chaos_calmer  (legacy production, backports) -- avoid
-* openwrt-18.06 (production, backports) -- avoid
-* openwrt-19.07 (production, backports)
-* openwrt-21.02 (pre-production, hardware enablement)
-* master        (pre-production, hardware enablement)
+* chaos_calmer  (legacy production, backports) -- avoid, EOL upstream
+* openwrt-18.06 (production, backports) -- avoid, EOL upstream
+* openwrt-19.07 (production, backports) -- avoid, EOL upstream
+* openwrt-22.03 (pre-production, hardware enablement, backports) -- EOL upstream
+* openwrt-23.05 (pre-production, hardware enablement, build fixes)
+* openwrt-24.10 (pre-production, hardware enablement)
 
 Inactive branches for SIMETBOX:
-* lede-17.01    -- superseded by openwrt-18.06. Do not use.
+* every other openwrt version.
